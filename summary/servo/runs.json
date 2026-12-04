@@ -1336,5 +1336,6 @@
 {"date":"2026-11-26T03:43:24Z","wpt_revision":"dc65cf0a3","product_revision":"Servo 0.8.0-e6b829dca","run_id":5891614913069056},
 {"date":"2026-11-28T03:50:49Z","wpt_revision":"67903cd58","product_revision":"Servo 0.8.0-461f99fc5","run_id":5400211447611392},
 {"date":"2026-12-01T16:07:48Z","wpt_revision":"75c11f957","product_revision":"Servo 0.8.0-cd363d44e","run_id":5068216616091648},
-{"date":"2026-12-02T15:41:26Z","wpt_revision":"8becd6459","product_revision":"Servo 0.9.0-0ad37176b","run_id":5215335184334848}
+{"date":"2026-12-02T15:41:26Z","wpt_revision":"8becd6459","product_revision":"Servo 0.9.0-0ad37176b","run_id":5215335184334848},
+{"date":"2026-12-03T17:50:19Z","wpt_revision":"a4f7757da","product_revision":"Servo 0.9.0-0ad37176b","run_id":5158214971424768}
 ]}
