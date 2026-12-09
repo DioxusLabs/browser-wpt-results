@@ -2951,5 +2951,6 @@
 {"date":"2026-12-05T04:17:28Z","wpt_revision":"92cf24df3","product_revision":"161.0.8200.0","run_id":5186086389940224},
 {"date":"2026-12-06T11:56:39Z","wpt_revision":"b7e78febd","product_revision":"161.0.8204.0","run_id":5077456701358080},
 {"date":"2026-12-07T02:39:35Z","wpt_revision":"5897dd7e3","product_revision":"161.0.8205.0","run_id":5187811926605824},
-{"date":"2026-12-08T04:24:57Z","wpt_revision":"611d90a0b","product_revision":"161.0.8207.0","run_id":5371311250210816}
+{"date":"2026-12-08T04:24:57Z","wpt_revision":"611d90a0b","product_revision":"161.0.8207.0","run_id":5371311250210816},
+{"date":"2026-12-09T03:49:54Z","wpt_revision":"73b67e486","product_revision":"161.0.8209.0","run_id":5173175483367424}
 ]}
