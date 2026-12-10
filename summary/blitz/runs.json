@@ -1465,5 +1465,10 @@
 {"date":"2026-12-09T14:03:46Z","wpt_revision":"77889c948","product_revision":"4c4abfc6cdaca1ef190e55dd2e7f0795c4e275e8","commit_message":"Fire scrollend when user scroll gestures end (#1842)"},
 {"date":"2026-12-09T14:17:43Z","wpt_revision":"77889c948","product_revision":"19a75703012eea3fc83b7df1ebf58fb3e056c35d","commit_message":"cargo update"},
 {"date":"2026-12-09T14:18:04Z","wpt_revision":"77889c948","product_revision":"ac3527439a639a3663edc5d456d4c335951811fe","commit_message":"Bump version for 0.3.0-beta.7 release"},
-{"date":"2026-12-09T16:55:13Z","wpt_revision":"77889c948","product_revision":"631cf24bb2246fa9fe6066e436f1f4c821bcbc9a","commit_message":"Dispatch auxclick for non-main button clicks (#1899)"}
+{"date":"2026-12-09T16:55:13Z","wpt_revision":"77889c948","product_revision":"631cf24bb2246fa9fe6066e436f1f4c821bcbc9a","commit_message":"Dispatch auxclick for non-main button clicks (#1899)"},
+{"date":"2026-12-10T10:09:20Z","wpt_revision":"77889c948","product_revision":"4e198d919241324d86c6ee9e7ff4ac350120913b","commit_message":"Dispatch keypress events and insert text as their default action (#1900)"},
+{"date":"2026-12-10T10:10:56Z","wpt_revision":"77889c948","product_revision":"d7083a933dc3cc0fa2b8d3dc4d9a9d5375ffd2c1","commit_message":"Forward paste to the focused sub-document (#1901)"},
+{"date":"2026-12-10T12:21:38Z","wpt_revision":"77889c948","product_revision":"e1f6d60238aaeace9ef6c4e0233ffba4fcd0c0de","commit_message":"Implement CSS animation and transition events (#1898)"},
+{"date":"2026-12-10T12:28:41Z","wpt_revision":"77889c948","product_revision":"84f7216a4f97bfb105077e1af745f7858c2b3e46","commit_message":"blitz-html: parse as HTML without sniffing in from_html, add from_markup (#1904)"},
+{"date":"2026-12-10T12:43:15Z","wpt_revision":"77889c948","product_revision":"faac0cbb1f1aa8ed9b87223199a3c7e1533fa0b8","commit_message":"Shell: Imports from winit-core where possible (#1905)"}
 ]}
