@@ -1490,5 +1490,15 @@
 {"date":"2026-12-13T23:18:00Z","wpt_revision":"c154e12b6","product_revision":"e3900eb135f14b92b77d85119f6a0406022236bc","commit_message":"Bump WPT pin to c154e12b6 (wpt master 2026-12-13) (#1947)"},
 {"date":"2026-12-14T11:13:03Z","wpt_revision":"c154e12b6","product_revision":"e1aa7525ea1af2506db15458a78006e071ea7a4f","commit_message":"Update Blitz to Stylo 0.26 (#1950)"},
 {"date":"2026-12-14T12:03:35Z","wpt_revision":"c154e12b6","product_revision":"f18a7984eeceaa5529911f16cd02ccb07c8bf182","commit_message":"Size <input type=\"number\"> as a text-entry leaf (#1676)"},
-{"date":"2026-12-14T12:34:23Z","wpt_revision":"c154e12b6","product_revision":"f76916aee26e8f542de503edb214958e8fcf4b31","commit_message":"Map the SVG presentation attributes Stylo parses behind svg-properties (#1941)"}
+{"date":"2026-12-14T12:34:23Z","wpt_revision":"c154e12b6","product_revision":"f76916aee26e8f542de503edb214958e8fcf4b31","commit_message":"Map the SVG presentation attributes Stylo parses behind svg-properties (#1941)"},
+{"date":"2026-12-14T13:36:26Z","wpt_revision":"c154e12b6","product_revision":"5d9919e370162d6438e5f55a06b556d9f69f0455","commit_message":"Honor form overrides on submit inputs and default submit buttons (#1953)"},
+{"date":"2026-12-14T13:41:53Z","wpt_revision":"c154e12b6","product_revision":"8fdf96c9a6186292d15eadeaa22a56c0812cc9e6","commit_message":"Look up literal fragment targets before percent-decoding (#1951)"},
+{"date":"2026-12-14T14:08:41Z","wpt_revision":"c154e12b6","product_revision":"5975c6787a6a2c2ec39b6b3da4d2311e2dd15777","commit_message":"Replace mailto form headers and encode spaces as %20 on GET (#1952)"},
+{"date":"2026-12-14T15:05:23Z","wpt_revision":"c154e12b6","product_revision":"29fd459af3533dd4c9e77d33706e17eb76e5704c","commit_message":"Mask the value of password inputs in parley_web::TextEditor (#1958)"},
+{"date":"2026-12-14T15:41:00Z","wpt_revision":"c154e12b6","product_revision":"32c7fb35abaa69dfae557551fea7dc6972b8b646","commit_message":"Don't clobber persistent inline layout state during measure (ComputeSize) passes (#943)"},
+{"date":"2026-12-14T15:42:23Z","wpt_revision":"c154e12b6","product_revision":"0dce7258f51b7f617e74dc75d075b22cc7284859","commit_message":"feat(blitz-dom): dispatch change event for text input and textarea on commit (#1917)"},
+{"date":"2026-12-14T16:44:17Z","wpt_revision":"c154e12b6","product_revision":"f8e815fb40f3f76e06c2782265178fa11f94c50d","commit_message":"Mitigate Maven Central rate limits in Android browser builds (#1960)"},
+{"date":"2026-12-14T17:56:00Z","wpt_revision":"c154e12b6","product_revision":"43fb010ce461eef45a882ee239c27fd54c323e11","commit_message":"Implement beforeinput event (#1910)"},
+{"date":"2026-12-14T18:21:58Z","wpt_revision":"c154e12b6","product_revision":"c707c6424210f8e162036fbd705de628af37ae8d","commit_message":"Implement `onselect` event support (#1962)"},
+{"date":"2026-12-14T18:29:42Z","wpt_revision":"c154e12b6","product_revision":"2f6e8c9d6e6029b407b7accde5d6e9ca9ced9e54","commit_message":"Add ViewportResize DOM event (#1961)"}
 ]}
