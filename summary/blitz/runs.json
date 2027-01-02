@@ -1544,5 +1544,12 @@
 {"date":"2026-12-31T15:10:58Z","wpt_revision":"afc95417e","product_revision":"d979d5de57334263d45ec5d0c6263bddbbd1f209","commit_message":"Discard stale grid info when a node stops being a grid container (#2103)"},
 {"date":"2027-01-01T12:25:04Z","wpt_revision":"afc95417e","product_revision":"8ac1c597546187440ef0ba7b1729ca59e5220f9b","commit_message":"Upgrade Stylo to 0.27 (#2105)"},
 {"date":"2027-01-01T23:48:41Z","wpt_revision":"afc95417e","product_revision":"06025c49c4d36304c738b2395a40cf4ef40299a9","commit_message":"blitz-paint: paint nothing for image data with no pixel buffer"},
-{"date":"2027-01-02T12:36:00Z","wpt_revision":"afc95417e","product_revision":"2d8d5e92ba757e668da3582489ce12a5b65b49ae","commit_message":"Move Boa to the revision formal-web uses (#2107)"}
+{"date":"2027-01-02T12:36:00Z","wpt_revision":"afc95417e","product_revision":"2d8d5e92ba757e668da3582489ce12a5b65b49ae","commit_message":"Move Boa to the revision formal-web uses (#2107)"},
+{"date":"2027-01-02T13:40:07Z","wpt_revision":"afc95417e","product_revision":"ed2e7c4bef586dce6cd81cead5491f9bc7238d7b","commit_message":"blitz-dom: choose resolve stages from the document-wide damage union (#2113)"},
+{"date":"2027-01-02T14:59:28Z","wpt_revision":"afc95417e","product_revision":"e89620ef4561cbd11c91b1f29bc1de0c95814d3e","commit_message":"blitz-dom: drop unpinned detached nodes when the mutator is dropped (#2116)"},
+{"date":"2027-01-02T15:36:54Z","wpt_revision":"afc95417e","product_revision":"a55742e4a7e7bcfb3091df6cdeb81dd771fdc350","commit_message":"blitz-vibey-script: hold listeners and side objects on traced node wrappers (#2117)"},
+{"date":"2027-01-02T15:41:30Z","wpt_revision":"afc95417e","product_revision":"9c68a5d85f3d2c8ba59d20d6e13a661abb92598a","commit_message":"blitz-vibey-script: let the GC reclaim removed nodes (#2119)"},
+{"date":"2027-01-02T17:24:41Z","wpt_revision":"afc95417e","product_revision":"1fec36feffff0965d869f7d38592899649285dc7","commit_message":"Use FxHashSet for sets of NodeIds (#2121)"},
+{"date":"2027-01-02T17:58:39Z","wpt_revision":"afc95417e","product_revision":"dbc61accc8362d8f43644deecd8128d54a0e6ccd","commit_message":"Use FxHash for small-key maps and sets (#2129)"},
+{"date":"2027-01-02T18:27:26Z","wpt_revision":"afc95417e","product_revision":"7346d362f0674a16c67a024f16b37dcc0fc3986e","commit_message":"Keep attribute name case on non-HTML elements in script attribute methods (#2130)"}
 ]}
